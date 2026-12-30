@@ -1,0 +1,10 @@
+{
+  "name": "p30hd-lineage-magisk",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Scripts for LineageOS 19.1 + Magisk on Teclast P30HD (M5P1, Unisoc SC9863A)",
+  "license": "MIT",
+  "dependencies": {
+    "usb": "3.3.1"
+  }
+}
